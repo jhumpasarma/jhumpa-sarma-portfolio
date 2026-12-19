@@ -1,0 +1,143 @@
+:root{--ink:#17263c;--muted:#5e6b7d;--blue:#214f82;--blue-dark:#173b63;--accent:#2e6da4;--line:#dce3eb;--paper:#fff;--wash:#f4f7fa;--max:1120px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:86px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,Arial,sans-serif;font-size:15px;line-height:1.72}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+.site-header{height:76px;display:flex;align-items:center;justify-content:space-between;padding:0 max(5vw,24px);border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);z-index:10}
+.brand{font-family:"Source Serif 4",Georgia,serif;font-size:22px;font-weight:700;color:var(--ink);letter-spacing:-.3px}
+nav{display:flex;gap:24px;align-items:center}
+nav a{font-size:12px;color:#43536a;font-weight:600}
+nav a:hover{color:var(--accent);text-decoration:none}
+.nav-cta{border:1px solid #aebdce;padding:8px 15px;border-radius:4px;color:var(--blue)}
+.menu-toggle{display:none;background:none;border:0;color:var(--ink);font-size:24px}
+.section{max-width:var(--max);margin:auto;padding:76px 30px;display:grid;grid-template-columns:160px 1fr;gap:44px;border-bottom:1px solid var(--line)}
+.hero{min-height:520px;align-items:center;grid-template-columns:1.2fr .8fr;padding-top:75px;padding-bottom:75px}
+.eyebrow,.section-label,.timeline-date,.project-index,.cert-type,.mono,.panel-kicker{font-size:10px;font-weight:700;letter-spacing:1.4px;color:var(--blue);text-transform:uppercase}
+h1,h2,h3,h4,p{margin-top:0}
+h1{font-family:"Source Serif 4",Georgia,serif;font-size:clamp(48px,6vw,68px);line-height:1.08;letter-spacing:-1.8px;margin:18px 0 8px;color:#172b45}
+.hero-subtitle{font-size:18px;font-weight:600;color:var(--blue);margin-bottom:20px}
+.hero-lede{font-size:15px;color:var(--muted);max-width:640px}
+.hero-actions,.contact-links{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0}
+.button{padding:11px 17px;border-radius:4px;font-size:12px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--blue)}
+.button:hover{text-decoration:none}
+.primary{background:var(--blue);color:white}
+.primary:hover{background:var(--blue-dark)}
+.secondary{background:white;color:var(--blue)}
+.hero-meta{display:flex;gap:18px;flex-wrap:wrap;color:#657387;font-size:11px;margin-top:32px}
+.hero-meta span+span:before{content:"·";margin-right:18px;color:#9aa8b8}
+.profile-panel{background:var(--wash);border:1px solid var(--line);padding:27px 29px;border-top:3px solid var(--blue)}
+.profile-panel ul{padding-left:18px;color:#4e5d70;font-size:13px;margin:18px 0 22px}
+.profile-panel li{padding:4px 0}
+.panel-rule{height:1px;background:var(--line);margin:20px 0}
+.panel-note{font-size:12px;color:var(--muted);margin:0}
+.section-label{padding-top:8px}
+.section-content h2{font-family:"Source Serif 4",Georgia,serif;font-size:clamp(29px,3.5vw,40px);font-weight:600;letter-spacing:-.7px;line-height:1.22;margin:0 0 23px;color:#1b304c}
+.section-content h2 em{font-style:normal;color:var(--blue)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;color:#536174;font-size:14px}
+.about-grid p{margin:0}
+.stat-row{display:flex;gap:55px;margin-top:34px;padding-top:24px;border-top:1px solid var(--line)}
+.stat-row div{display:grid}
+.stat-row strong{font-size:22px;letter-spacing:-.5px;color:var(--blue)}
+.stat-row span,.fine-print{font-size:11px;color:#758296}
+.fine-print{line-height:1.7;margin-top:20px}
+.timeline{border-left:1px solid #c7d2df;margin-left:4px}
+.timeline-item{display:grid;grid-template-columns:130px 1fr;gap:20px;padding:0 0 32px 24px;position:relative}
+.timeline-item:before{content:'';position:absolute;left:-5px;top:6px;width:9px;height:9px;border-radius:50%;background:var(--blue)}
+h3{font-size:17px;margin:0 0 5px;color:#203650}
+.muted{color:#69778a;font-size:12px;margin:0 0 10px}
+.timeline-item p{font-size:13px;color:#566478;margin:5px 0}
+.chip{display:inline-block;border:1px solid #c7d4e2;border-radius:3px;padding:4px 9px;font-size:10px;color:#4d6077;margin-top:8px;background:#f7f9fb}
+.section-heading,.experience-top{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.experience-card{background:#f8fafc;border:1px solid var(--line);padding:26px}
+.work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:18px}
+.work-grid h4{font-size:13px;margin:0 0 8px;color:var(--blue)}
+.work-grid p,.project-card p,.research-points{font-size:12px;color:#566478}
+.confidential-note{border-top:1px solid var(--line);padding-top:14px;color:#78869a;font-size:10px;margin:20px 0 0}
+.research{background:#f8fafc}
+.research-lede,.section-intro{color:#59687b;max-width:760px;font-size:14px}
+.research-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:26px 0}
+.research-metric{background:white;border:1px solid var(--line);padding:17px;display:grid}
+.research-metric strong{font-size:24px;color:var(--blue)}
+.research-metric span{font-size:10px;color:#69788b}
+.research-points{padding-left:18px;line-height:2}
+.text-link,.project-card a,.certificate-card a{color:var(--blue);font-size:12px;font-weight:700}
+.project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}
+.project-card{background:white;border:1px solid var(--line);padding:23px;min-height:245px;display:flex;flex-direction:column;align-items:flex-start}
+.project-card.featured{background:#f6f9fc;border-top:3px solid var(--blue)}
+.project-index{margin-bottom:16px}
+.project-card h3{font-family:"Source Serif 4",Georgia,serif;font-size:19px}
+.project-card p{flex:1}
+.project-note{font-size:11px;color:#758296}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}
+.tags span{font-size:9px;border:1px solid #d5dee8;color:#596b80;padding:3px 7px;border-radius:2px}
+.skills-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}
+.skills-grid div{padding:18px;background:#f8fafc;border:1px solid var(--line)}
+.skills-grid h3{color:var(--blue);font-size:13px}
+.skills-grid p{font-size:12px;color:#59687b;margin:0}
+.filter-row{display:flex;gap:8px;margin:20px 0}
+.filter{background:white;color:#52647a;border:1px solid #cbd6e2;padding:7px 12px;border-radius:3px;font-size:10px;font-weight:600;cursor:pointer}
+.filter.active{background:var(--blue);color:white;border-color:var(--blue)}
+ .certificate-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:stretch}
+.certificate-card{background:white;border:1px solid var(--line);overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.certificate-card[hidden]{display:none}
+.certificate-card>a{display:flex;align-items:center;justify-content:center;background:#f4f6f8;min-height:300px;padding:12px}
+.certificate-card img{width:100%;height:300px;object-fit:contain;display:block}
+.certificate-card>div{padding:18px;display:flex;flex-direction:column;align-items:flex-start}
+.certificate-card h3{font-size:16px;line-height:1.35;margin:8px 0}
+.certificate-card p{font-size:13px;line-height:1.6;color:#647287;margin:0 0 12px}
+.certificate-card a:not(:first-child){font-size:12px;margin-top:auto;padding-top:6px}
+.cert-type{font-size:8px;letter-spacing:.7px}
+.certificate-card h3{font-size:14px;margin:7px 0}
+.certificate-card p{font-size:11px;color:#647287}
+.certificate-card a:not(:first-child){font-size:10px}
+.recognition-extra{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:23px}
+.recognition-extra div{border:1px solid var(--line);padding:17px;display:grid;background:#fbfcfd}
+.recognition-extra strong{font-size:13px;color:#203650}
+.recognition-extra span{font-size:11px;color:#647287}
+.recognition-extra small{font-size:10px;color:#78869a;margin-top:8px;line-height:1.5}
+.ielts-card{border-top:3px solid var(--blue)!important}
+.ielts-score{font-size:22px!important;font-weight:700;color:var(--blue)!important}
+.contact{border:0}
+.contact .section-content>h2{font-size:clamp(32px,4.5vw,48px);max-width:780px}
+.contact .section-content>p:not(.eyebrow){color:#59687b}
+.contact-secondary{font-size:11px;line-height:2}
+.contact-secondary a{color:var(--blue)}
+footer{max-width:var(--max);margin:auto;padding:23px 30px;display:flex;align-items:center;justify-content:space-between;color:#78869a;font-size:10px}
+footer .brand{font-size:17px}
+footer a:last-child{color:var(--blue)}
+@media(max-width:900px){nav{gap:13px}.section{grid-template-columns:1fr;gap:15px;padding:62px 25px}.section-label{font-size:10px}.hero{grid-template-columns:1fr  .85fr;padding-top:55px}.work-grid{grid-template-columns:1fr}.certificate-grid{grid-template-columns:1fr}.site-header{padding:0 22px}}
+@media(max-width:700px){.menu-toggle{display:block}nav{display:none;position:absolute;top:76px;left:0;right:0;background:white;padding:18px 24px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}nav.open{display:flex}.hero{grid-template-columns:1fr}.profile-panel{margin-top:12px}.hero-meta{flex-direction:column;gap:5px}.hero-meta span+span:before{content:"";margin:0}}
+@media(max-width:560px){h1{font-size:48px}.about-grid,.project-grid,.skills-grid,.recognition-extra{grid-template-columns:1fr}.stat-row{gap:20px;justify-content:space-between}.stat-row strong{font-size:19px}.timeline-item{grid-template-columns:1fr;gap:5px}.section-heading,.experience-top{align-items:flex-start;flex-direction:column}.research-grid{gap:7px}.research-metric{padding:11px}.research-metric strong{font-size:20px}.certificate-card{grid-template-columns:1fr}.certificate-card>a{height:190px}.certificate-card img{object-fit:contain}footer{gap:10px;flex-wrap:wrap}}
+
+@media print{.site-header{position:static}.menu-toggle,.filter-row,.hero-actions,.contact-links,footer a:last-child{display:none!important}.section{break-inside:avoid;padding:32px 0}.hero{min-height:0}.research{background:white}.certificate-card{break-inside:avoid}}
+
+/* IELTS score details */
+.ielts-breakdown{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:8px 0}
+.ielts-breakdown span{display:flex;justify-content:space-between;gap:8px;padding:7px 9px;background:#f3f6fa;border:1px solid var(--line);font-size:11px!important}
+.ielts-breakdown b{color:var(--blue)}
+.ielts-report-link{display:inline-block;margin:7px 0 2px;color:var(--blue);font-size:12px;font-weight:700;text-decoration:none}
+.ielts-report-link:hover{text-decoration:underline}
+
+/* Certificate gallery: readable previews without cropping the original documents. */
+@media (max-width: 760px){.certificate-grid{grid-template-columns:1fr}.certificate-card>a{min-height:260px}.certificate-card img{height:260px}}
+
+/* Academic record and ISENSE poster additions */
+.poster-showcase { margin: 2rem 0 1.5rem; padding: 1.25rem; border: 1px solid var(--line, #d9dee7); border-radius: 14px; background: #fff; }
+.poster-showcase h3 { margin-top: 0; }
+.poster-title { font-family: Georgia, serif; font-weight: 600; }
+.poster-preview-link { display: block; max-width: 760px; margin: 1rem auto; border: 1px solid #d9dee7; border-radius: 8px; overflow: hidden; background: #f7f8fa; }
+.poster-preview-link img { display: block; width: 100%; height: auto; object-fit: contain; }
+.timeline-item p strong { color: #172b4d; }
+@media (max-width: 640px) { .poster-showcase { padding: .85rem; } }
+
+/* Expanded research-experience section */
+.research-experience-meta { display:flex; flex-wrap:wrap; gap:.55rem 1.25rem; margin:1.1rem 0 1.8rem; color:#536174; font-size:.92rem; }
+.section-content h3 { margin-top:1.65rem; margin-bottom:.55rem; }
+.class-grid { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:.65rem; margin:1rem 0 1.25rem; }
+.class-grid > div { display:flex; flex-direction:column; gap:.3rem; padding:.85rem; border:1px solid #dfe4ec; border-radius:10px; background:#fff; }
+.class-grid strong { color:#18345a; font-size:1rem; }
+.class-grid span { color:#586579; font-size:.82rem; line-height:1.35; }
+.research-metric-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:.75rem; margin:1.5rem 0; }
+.research-metric-grid .research-metric { padding:1rem; border:1px solid #dfe4ec; border-radius:10px; background:#fff; }
+@media (max-width:760px) { .class-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .research-metric-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
